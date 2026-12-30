@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.fanfeed"
+    namespace = "com.jykim.fanfeed"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.fanfeed"
+        applicationId = "com.jykim.fanfeed"
         minSdk = 28
         targetSdk = 36
         versionCode = 1

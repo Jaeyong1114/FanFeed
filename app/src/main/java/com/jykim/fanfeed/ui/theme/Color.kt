@@ -1,4 +1,4 @@
-package com.example.fanfeed.ui.theme
+package com.jykim.fanfeed.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,4 +1,4 @@
-package com.example.fanfeed
+package com.jykim.fanfeed
 
 import org.junit.Test
 
